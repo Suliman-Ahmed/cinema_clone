@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#101014" />
+        </shape>
+    </item>
+    <item android:left="110dp" android:right="110dp" android:top="40dp" android:bottom="40dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <solid android:color="#E50914" />
+        </shape>
+    </item>
+</layer-list>
